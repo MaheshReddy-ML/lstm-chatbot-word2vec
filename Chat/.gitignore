@@ -1,0 +1,5 @@
+*.h5
+*.model
+*.pkl
+__pycache__/
+.venv/

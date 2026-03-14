@@ -1,0 +1,4 @@
+tensorflow>=2.15
+gensim>=4.3
+pandas>=2.0
+numpy>=1.26
