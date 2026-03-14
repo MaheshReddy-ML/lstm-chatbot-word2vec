@@ -26,13 +26,16 @@ The result is a chatbot-style generator capable of producing coherent text based
 # Architecture
 
 ↓ Tokenizer
+
 ↓ Word2Vec Embeddings
+
 ↓ Embedding Layer (Pretrained)
 
 ↓ LSTM Layer (128 units)
-↓Dropout (0.2)
 
-↓LSTM Layer (128 units)
+↓ Dropout (0.2)
+
+↓ LSTM Layer (128 units)
 
 ↓ Dense Softmax Layer (Vocabulary Prediction)
 
